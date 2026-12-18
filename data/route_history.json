@@ -1,0 +1,466 @@
+[
+  {
+    "id": "rh_20260222_233439_411590",
+    "timestamp": "2026-02-22T23:34:39.411590",
+    "start": "Thane",
+    "end": "Dadar",
+    "chosen_route": {
+      "name": "Via Highway",
+      "risk_score": 41.05,
+      "risk_level": "medium",
+      "distance_km": 25.8,
+      "time_minutes": 51
+    },
+    "all_routes_count": 3,
+    "weather": "Clear",
+    "weather_temp": 28.0
+  },
+  {
+    "id": "rh_20260222_191142_652169",
+    "timestamp": "2026-02-22T19:11:42.652169",
+    "start": "Borivali",
+    "end": "CST",
+    "chosen_route": {
+      "name": "Direct Route",
+      "risk_score": 29.1,
+      "risk_level": "low",
+      "distance_km": 32.39,
+      "time_minutes": 64
+    },
+    "all_routes_count": 3,
+    "weather": "Clear",
+    "weather_temp": 28.0
+  },
+  {
+    "id": "rh_20260222_183601_156738",
+    "timestamp": "2026-02-22T18:36:01.156738",
+    "start": "CST",
+    "end": "Marine Drive",
+    "chosen_route": {
+      "name": "Scenic Route",
+      "risk_score": 52.41,
+      "risk_level": "medium",
+      "distance_km": 4.64,
+      "time_minutes": 9
+    },
+    "all_routes_count": 3,
+    "weather": "Clear",
+    "weather_temp": 28.0
+  },
+  {
+    "id": "rh_20260222_183426_032308",
+    "timestamp": "2026-02-22T18:34:26.033306",
+    "start": "Worli",
+    "end": "Lower Parel",
+    "chosen_route": {
+      "name": "Via Highway",
+      "risk_score": 58.86,
+      "risk_level": "medium",
+      "distance_km": 3.45,
+      "time_minutes": 8
+    },
+    "all_routes_count": 3,
+    "weather": "Clear",
+    "weather_temp": 28.0
+  },
+  {
+    "id": "rh_20260222_183404_660193",
+    "timestamp": "2026-02-22T18:34:04.661191",
+    "start": "Worli",
+    "end": "Lower Parel",
+    "chosen_route": {
+      "name": "Direct Route",
+      "risk_score": 51.51,
+      "risk_level": "medium",
+      "distance_km": 2.74,
+      "time_minutes": 5
+    },
+    "all_routes_count": 3,
+    "weather": "Clear",
+    "weather_temp": 28.0
+  },
+  {
+    "id": "rh_20260222_171309_231198",
+    "timestamp": "2026-02-22T17:13:09.231198",
+    "start": "Powai",
+    "end": "Ghatkopar",
+    "chosen_route": {
+      "name": "Scenic Route",
+      "risk_score": 43.08,
+      "risk_level": "medium",
+      "distance_km": 5.42,
+      "time_minutes": 12
+    },
+    "all_routes_count": 3,
+    "weather": "Clear",
+    "weather_temp": 28.0
+  },
+  {
+    "id": "rh_20260222_171305_422166",
+    "timestamp": "2026-02-22T17:13:05.422166",
+    "start": "Powai",
+    "end": "Ghatkopar",
+    "chosen_route": {
+      "name": "Scenic Route",
+      "risk_score": 35.9,
+      "risk_level": "medium",
+      "distance_km": 5.42,
+      "time_minutes": 10
+    },
+    "all_routes_count": 3,
+    "weather": "Clear",
+    "weather_temp": 28.0
+  },
+  {
+    "id": "rh_20260222_171301_930007",
+    "timestamp": "2026-02-22T17:13:01.930007",
+    "start": "Powai",
+    "end": "Ghatkopar",
+    "chosen_route": {
+      "name": "Scenic Route",
+      "risk_score": 46.67,
+      "risk_level": "medium",
+      "distance_km": 5.42,
+      "time_minutes": 14
+    },
+    "all_routes_count": 3,
+    "weather": "Clear",
+    "weather_temp": 28.0
+  },
+  {
+    "id": "rh_20260222_171255_449069",
+    "timestamp": "2026-02-22T17:12:55.449069",
+    "start": "Powai",
+    "end": "Ghatkopar",
+    "chosen_route": {
+      "name": "Scenic Route",
+      "risk_score": 35.9,
+      "risk_level": "medium",
+      "distance_km": 5.42,
+      "time_minutes": 10
+    },
+    "all_routes_count": 3,
+    "weather": "Clear",
+    "weather_temp": 28.0
+  },
+  {
+    "id": "rh_20260222_171255_408808",
+    "timestamp": "2026-02-22T17:12:55.408808",
+    "start": "Powai",
+    "end": "Ghatkopar",
+    "chosen_route": {
+      "name": "Scenic Route",
+      "risk_score": 35.9,
+      "risk_level": "medium",
+      "distance_km": 5.42,
+      "time_minutes": 10
+    },
+    "all_routes_count": 3,
+    "weather": "Clear",
+    "weather_temp": 28.0
+  },
+  {
+    "id": "rh_20260222_170958_788865",
+    "timestamp": "2026-02-22T17:09:58.788865",
+    "start": "Ghatkopar",
+    "end": "Mulund",
+    "chosen_route": {
+      "name": "Via Highway",
+      "risk_score": 45.37,
+      "risk_level": "medium",
+      "distance_km": 11.01,
+      "time_minutes": 22
+    },
+    "all_routes_count": 3,
+    "weather": "Clear",
+    "weather_temp": 28.0
+  },
+  {
+    "id": "rh_20260222_170841_168065",
+    "timestamp": "2026-02-22T17:08:41.168065",
+    "start": "Kurla",
+    "end": "Lower Parel",
+    "chosen_route": {
+      "name": "Via Highway",
+      "risk_score": 43.1,
+      "risk_level": "medium",
+      "distance_km": 11.41,
+      "time_minutes": 22
+    },
+    "all_routes_count": 3,
+    "weather": "Clear",
+    "weather_temp": 28.0
+  },
+  {
+    "id": "rh_20260222_170149_017663",
+    "timestamp": "2026-02-22T17:01:49.017663",
+    "start": "Nariman Point",
+    "end": "Juhu",
+    "chosen_route": {
+      "name": "Via Highway",
+      "risk_score": 32.84,
+      "risk_level": "low",
+      "distance_km": 19.12,
+      "time_minutes": 38
+    },
+    "all_routes_count": 3,
+    "weather": "Clear",
+    "weather_temp": 28.0
+  },
+  {
+    "id": "rh_20260222_170140_372370",
+    "timestamp": "2026-02-22T17:01:40.372370",
+    "start": "Nariman Point",
+    "end": "Juhu",
+    "chosen_route": {
+      "name": "Via Highway",
+      "risk_score": 33.86,
+      "risk_level": "low",
+      "distance_km": 19.07,
+      "time_minutes": 38
+    },
+    "all_routes_count": 3,
+    "weather": "Clear",
+    "weather_temp": 28.0
+  },
+  {
+    "id": "rh_20260222_165553_567585",
+    "timestamp": "2026-02-22T16:55:53.567585",
+    "start": "Kurla",
+    "end": "Juhu",
+    "chosen_route": {
+      "name": "Via Highway",
+      "risk_score": 34.72,
+      "risk_level": "low",
+      "distance_km": 8.05,
+      "time_minutes": 16
+    },
+    "all_routes_count": 3,
+    "weather": "Clear",
+    "weather_temp": 28.0
+  },
+  {
+    "id": "rh_20260222_163134_079061",
+    "timestamp": "2026-02-22T16:31:34.079061",
+    "start": "Ghatkopar",
+    "end": "Mulund",
+    "chosen_route": {
+      "name": "Direct Route",
+      "risk_score": 60.81,
+      "risk_level": "high",
+      "distance_km": 10.99,
+      "time_minutes": 34
+    },
+    "all_routes_count": 3,
+    "weather": "Clear",
+    "weather_temp": 28.0
+  },
+  {
+    "id": "rh_20260222_163134_037749",
+    "timestamp": "2026-02-22T16:31:34.037749",
+    "start": "Ghatkopar",
+    "end": "Mulund",
+    "chosen_route": {
+      "name": "Direct Route",
+      "risk_score": 60.81,
+      "risk_level": "high",
+      "distance_km": 10.99,
+      "time_minutes": 34
+    },
+    "all_routes_count": 3,
+    "weather": "Clear",
+    "weather_temp": 28.0
+  },
+  {
+    "id": "rh_20260222_133625_815007",
+    "timestamp": "2026-02-22T13:36:25.815007",
+    "start": "CST",
+    "end": "Kurla",
+    "chosen_route": {
+      "name": "Via Highway",
+      "risk_score": 33.4,
+      "risk_level": "low",
+      "distance_km": 16.22,
+      "time_minutes": 32
+    },
+    "all_routes_count": 3,
+    "weather": "Clear",
+    "weather_temp": 28.0
+  },
+  {
+    "id": "rh_20260222_013221_141568",
+    "timestamp": "2026-02-22T01:32:21.141568",
+    "start": "CST",
+    "end": "Churchgate",
+    "chosen_route": {
+      "name": "Via Highway",
+      "risk_score": 56.56,
+      "risk_level": "medium",
+      "distance_km": 1.58,
+      "time_minutes": 3
+    },
+    "all_routes_count": 3,
+    "weather": "Clear",
+    "weather_temp": 28.0
+  },
+  {
+    "id": "rh_20260221_231919_212159",
+    "timestamp": "2026-02-21T23:19:19.212159",
+    "start": "Worli",
+    "end": "Kurla",
+    "chosen_route": {
+      "name": "Via Highway",
+      "risk_score": 35.38,
+      "risk_level": "medium",
+      "distance_km": 10.96,
+      "time_minutes": 21
+    },
+    "all_routes_count": 3,
+    "weather": "Clear",
+    "weather_temp": 28.0
+  },
+  {
+    "id": "rh_20260221_190055_841137",
+    "timestamp": "2026-02-21T19:00:55.841137",
+    "start": "Thane",
+    "end": "Mulund",
+    "chosen_route": {
+      "name": "Scenic Route",
+      "risk_score": 40.0,
+      "risk_level": "medium",
+      "distance_km": 7.06,
+      "time_minutes": 14
+    },
+    "all_routes_count": 3,
+    "weather": "Clear",
+    "weather_temp": 28.0
+  },
+  {
+    "id": "rh_20260221_181840_156190",
+    "timestamp": "2026-02-21T18:18:40.156190",
+    "start": "Andheri",
+    "end": "CST",
+    "chosen_route": {
+      "name": "Scenic Route",
+      "risk_score": 33.2,
+      "risk_level": "low",
+      "distance_km": 20.01,
+      "time_minutes": 40
+    },
+    "all_routes_count": 3,
+    "weather": "Clear",
+    "weather_temp": 28.0
+  },
+  {
+    "id": "rh_20260221_171354_024303",
+    "timestamp": "2026-02-21T17:13:54.024303",
+    "start": "Thane",
+    "end": "Navi Mumbai",
+    "chosen_route": {
+      "name": "Via Highway",
+      "risk_score": 34.19,
+      "risk_level": "low",
+      "distance_km": 18.49,
+      "time_minutes": 36
+    },
+    "all_routes_count": 3,
+    "weather": "Clear",
+    "weather_temp": 28.0
+  },
+  {
+    "id": "rh_20260221_171321_177626",
+    "timestamp": "2026-02-21T17:13:21.177626",
+    "start": "CST",
+    "end": "Thane",
+    "chosen_route": {
+      "name": "Direct Route",
+      "risk_score": 31.61,
+      "risk_level": "low",
+      "distance_km": 33.61,
+      "time_minutes": 67
+    },
+    "all_routes_count": 3,
+    "weather": "Clear",
+    "weather_temp": 28.0
+  },
+  {
+    "id": "rh_20260221_134417_126668",
+    "timestamp": "2026-02-21T13:44:17.126668",
+    "start": "Thane",
+    "end": "Navi Mumbai",
+    "chosen_route": {
+      "name": "OSM Smart Route",
+      "risk_score": 60.68,
+      "risk_level": "high",
+      "distance_km": 2.16,
+      "time_minutes": 43.0
+    },
+    "all_routes_count": 1,
+    "weather": "Clear",
+    "weather_temp": null
+  },
+  {
+    "id": "rh_20260221_134416_659924",
+    "timestamp": "2026-02-21T13:44:16.659924",
+    "start": "Thane",
+    "end": "Navi Mumbai",
+    "chosen_route": {
+      "name": "OSM Smart Route",
+      "risk_score": 68.05,
+      "risk_level": "high",
+      "distance_km": 2.16,
+      "time_minutes": 43.0
+    },
+    "all_routes_count": 1,
+    "weather": "Clear",
+    "weather_temp": null
+  },
+  {
+    "id": "rh_20260221_134346_066144",
+    "timestamp": "2026-02-21T13:43:46.066144",
+    "start": "Thane",
+    "end": "Navi Mumbai",
+    "chosen_route": {
+      "name": "OSM Smart Route",
+      "risk_score": 48.64,
+      "risk_level": "medium",
+      "distance_km": 2.16,
+      "time_minutes": 43.0
+    },
+    "all_routes_count": 1,
+    "weather": "Clear",
+    "weather_temp": null
+  },
+  {
+    "id": "rh_20260221_134345_596391",
+    "timestamp": "2026-02-21T13:43:45.596391",
+    "start": "Thane",
+    "end": "Navi Mumbai",
+    "chosen_route": {
+      "name": "OSM Smart Route",
+      "risk_score": 38.14,
+      "risk_level": "medium",
+      "distance_km": 2.16,
+      "time_minutes": 43.0
+    },
+    "all_routes_count": 1,
+    "weather": "Clear",
+    "weather_temp": null
+  },
+  {
+    "id": "rh_20260221_134344_837104",
+    "timestamp": "2026-02-21T13:43:44.837104",
+    "start": "Thane",
+    "end": "Navi Mumbai",
+    "chosen_route": {
+      "name": "OSM Smart Route",
+      "risk_score": 48.85,
+      "risk_level": "medium",
+      "distance_km": 2.16,
+      "time_minutes": 43.0
+    },
+    "all_routes_count": 1,
+    "weather": "Clear",
+    "weather_temp": null
+  }
+]
